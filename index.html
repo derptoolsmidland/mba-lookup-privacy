@@ -22,53 +22,63 @@
 </head>
 <body>
 <h1>MBA Lookup — Privacy Policy</h1>
-<p class="meta">Effective date: July 22, 2026 &middot; App: <code>com.mbaparser.lookup</code></p>
+<p class="meta">Effective date: December 8, 2026 &middot; App: <code>com.mbaparser.lookup</code></p>
 
 <p>MBA Lookup is a companion app for mobile tool distributors who run
 the MBA Parser desktop software on their own computer. This policy
 describes what the app does with data. The short version:
-<strong>your data stays on your own devices, and we — the developer —
-never receive any of it.</strong></p>
+<strong>your business data is locked with a key that only your own
+computer and the phones you pair hold. We, the developer, run a relay
+that passes the locked data between them, and we cannot read it.</strong></p>
 
 <h2>Data we collect</h2>
-<p><strong>None.</strong> MBA Lookup does not transmit any data to the
-developer or to any third party. The app contains no analytics, no
-advertising, no crash reporting, and no accounts held with us.</p>
+<p>The app has no analytics, no advertising and no crash reporting.
+When your desktop software is connected to our sync relay, the relay
+receives: a random device ID and access code created when you pair a
+phone, the device name you type when pairing, and the network
+address, time and size of each request. We use these only to deliver
+your data to your own devices and to keep other people out of them.
+We do not sell them, share them, or use them for advertising. The
+relay is hosted for us by Cloudflare.</p>
 
-<h2>Data stored on your device</h2>
+<h2>Your business data</h2>
 <p>The app stores a copy of business records (such as customer names,
-phone numbers, account balances, and parts/price information) that
-<strong>you</strong> sync to your phone from <strong>your own</strong>
-computer running the MBA Parser desktop software, over your own local
-network. This data:</p>
-<ul>
-  <li>originates from your own point-of-sale system and belongs to you;</li>
-  <li>travels only between your computer and your phone (or, if you
-      have configured one, your own private server);</li>
-  <li>never passes through servers operated by the developer — no such
-      servers exist;</li>
-  <li>can be removed at any time by signing out in the app or clearing
-      the app's data in Android settings, and is removed if you
-      uninstall the app.</li>
-</ul>
-<p>You are responsible for the business data you choose to sync, in
-the same way you are responsible for the data in your point-of-sale
-system.</p>
+phone numbers, account balances, parts and prices, orders and
+inventory counts) that <strong>you</strong> sync from <strong>your
+own</strong> computer running the MBA Parser desktop software. It
+travels between your computer and your phones either directly over
+your own local network, or through the relay. Before anything goes to
+the relay it is encrypted on your computer or phone with a key that
+only your computer and your paired phones hold; the relay stores and
+forwards only the encrypted form, and neither we nor our hosting
+provider can read it. The relay keeps only the latest copy of each
+data set and the changes your devices have not collected yet; each
+sync replaces the previous copy. If you run your own relay instead of
+ours, that relay is yours, not ours.</p>
+<p>Data on your phone can be removed at any time by signing out in the
+app or clearing the app's data in Android settings, and is removed if
+you uninstall the app. Revoking a phone in your desktop software cuts
+it off from your data at once. You are responsible for the business
+data you choose to sync, in the same way you are responsible for the
+data in your point-of-sale system.</p>
 
 <h2>Network access</h2>
-<p>The app talks only to devices you pair it with: your own computer
-on your local network (including a phone-hotspot network) or your own
-private server. Pairing is protected by a PIN that you set.</p>
+<p>The app talks only to your own computer on your local network
+(including a phone-hotspot network) and, when your desktop software
+uses one, to the sync relay. You pair a phone by scanning a QR code
+shown by your desktop software and approving the phone there.</p>
 
 <h2>Camera</h2>
-<p>The camera permission is used for exactly one thing: scanning the
-QR code shown by your desktop software to pair your phone with it. No
-images are stored or transmitted.</p>
+<p>The camera permission is used only to scan codes: the QR code shown
+by your desktop software to pair your phone with it, and barcodes on
+shipping labels and parts to look them up in the app. Scanning happens
+on the phone. No images are stored or transmitted.</p>
 
 <h2>Children</h2>
 <p>MBA Lookup is a business tool intended for users 18 and older. It
 is not directed at children and we do not knowingly collect any
-information from children (or, as described above, from anyone).</p>
+information from children (as described above, we collect only the
+device details listed).</p>
 
 <h2>Changes to this policy</h2>
 <p>If a future version of the app changes any of the above (for
